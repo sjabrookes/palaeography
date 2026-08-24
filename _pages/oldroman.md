@@ -57,7 +57,7 @@ permalink: /oldroman/
 
 <br>
 
-<a id="figure-5"></a><b>5) Square Capitals: Vatican City, Biblioteca Apostolica Vaticana, Vat. lat. 3256, fol 3v (Detail)</b>. Italy, <i>c</i>. 350 CE
+<a id="figure-5"></a><b>5) Square Capitals: Vatican City, Biblioteca Apostolica Vaticana, Vat. lat. 3256, fol 2 (Detail)</b>. Italy, <i>c</i>. 350 CE
   
 <div style="margin: 1.5rem 0 0 0; max-width: 700px; box-shadow: 0 2px 8px rgba(0,0,0,0.2); border-radius: 12px; overflow: hidden;">
   <img
