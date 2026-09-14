@@ -15,12 +15,12 @@ permalink: /carmina/
 
 <br>
 
-<a id="figure-2"><b>2) London, British Library, MS. Or. 2628 ('Lisbon Bible', vol. 2), fol. 28r (detail)</b>. Bible, with masorah magna and parva. Portugal, Lisbon, 1483</a>
+<a id="figure-2"><b>2) London, British Library, MS. Or. 2628 ('Lisbon Bible', vol. 3), fol. 28r (detail)</b>. Bible, with masorah magna and parva. Portugal, Lisbon, 1483</a>
   
 <div style="margin: 1.5rem 0 0 0; max-width: 700px; box-shadow: 0 2px 8px rgba(0,0,0,0.2); border-radius: 12px; overflow: hidden;">
   <img
     src="{{ 'images/decorative/carmina/BL_Or_2628_fol_28r.jpg' | relative_url }}"
-    alt="Image of London, British Library, MS. Or. 2628 ('Lisbon Bible', vol. 2), fol. 28r"
+    alt="Image of London, British Library, MS. Or. 2628 ('Lisbon Bible', vol. 2), fol. 32r"
     style="display:block; width:100%; height:auto; margin:0; border-radius:0; box-shadow:none;">
 </div>
 
