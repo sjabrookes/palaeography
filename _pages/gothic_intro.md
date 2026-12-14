@@ -102,7 +102,7 @@ permalink: /gothic/
   <div style="display: none; background-color: powderblue; padding: 10px;" data-show="inline-block">
     <p style="margin-bottom: 0;">
       <b>E</b>t percussit ínímícos suos ín pos-<br>
-      teriora: obrobrium sempiternu<i>m</i>
+      teriora: obprobrium sempiternu<i>m</i>
     </p>
   </div>
 
